@@ -1,0 +1,53 @@
+ID,Portfolio,Tag (Return),Tag (Type),Owner,Transaction Description,Category,Type,Sub Type,Cost,Valuation
+CASH,Emergency,Capital Preservation,Liquid,ABK,CASH,Debt,Cash,Cash,900000.0,936000.0
+EPF01,Retirement,Core Fixed Income,Debt Core,ABK,EPF Anand,Debt,EPF,EPF,2000000.0,3500000.0
+FD0031,Retirement,Core Fixed Income,Debt Core,ABK,REC Bonds,Debt,Bonds,Bonds,1800000.0,1890000.0
+MF031,Retirement,Growth,EQ Core,ABK,Mirae Asset Large & Midcap Dir-G,Equity,MF,MultiCap,349500.02,980942.44
+MF063,Retirement,Growth,EQ Core,ABK,UTI Nifty 50 Index Dir-G,Equity,MF,Large Cap,1213664.61,1535624.34
+MF066,Retirement,Core Fixed Income,Debt Core,ABK,HDFC Short Term Debt Dir-G,Debt,MF,Short Term,1000001.22,1096443.46
+MF071,Retirement,Aggressive Growth,EQ Core,ABK,Motilal Oswal Nifty Midcap 150 Dir-G,Equity,MF,Mid Cap,1959999.65,2159148.54
+MF074,Retirement,Growth,EQ Satellite,ABK,Motilal Oswal Nifty 200 Momentum 30 Index Dir-G,Equity,MF,Large Cap,1024249.59,1022807.6
+MF075,Retirement,Growth,EQ Satellite,ABK,Nippon India Nifty 50 Value 20 Index Dir-G,Equity,MF,Large Cap,311000.04,341726.5
+MF089,Retirement,Growth,Growth,ABK,Edelweiss NIFTY Large Mid Cap 250 Index Dir-G,Equity,MF,MultiCap,1949998.41,1991605.91
+NP001,Retirement,Growth,EQ Core,ABK,NPS Fund - ICICI Pru Equity Plan,Equity,NPS,NPS,450000.0,920000.0
+PPF01,Retirement,Core Fixed Income,Debt Core,ABK,PPF,Debt,PPF,PPF,1629000.0,2845000.0
+,Retirement,,,ABK,Nippon India Nifty 500 Momentum 50 Index Dir-G,Equity,MF,Large Cap,459999.62,453117.65
+G003,Children,Gold,Debt Core,ABK,Sovergian Gold Bonds,Gold,Gold,Bonds,117000.0,152000.0
+G005,Children,Gold,Debt Core,ABK,Gold Ornaments,Gold,Gold,Gold,110000.0,110000.0
+LIC004,Children,Core Fixed Income,Debt Core,ABK,LIC Term Insurance,Debt,LIC,LIC,13800.0,14000.0
+MF060,Children,Aggressive Growth,EQ Core,ABK,Kotak Midcap Dir-G,Equity,MF,Mid Cap,201482.48,354913.75
+MF085,Opportunity,Growth,EQ Satellite,ABK,Edelweiss Greater China Equity Offshore Dir-G,Equity,MF,International,300000.03,528950.53
+MF086,Opportunity,Growth,EQ Satellite,ABK,Motilal Oswal Nifty Bank Index Dir-G,Equity,MF,Large Cap,299999.96,391232.18
+STOCK1,Opportunity,Aggressive Growth,EQ Satellite,ABK,Stock Investments,Equity,Stock,Stock,1100000.0,1200000.0
+,Opportunity,Growth,EQ Satellite,ABK,Kotak Nifty 100 Low Volatility 30 Index Dir-G,Equity,MF,Large Cap,99999.82,105239.19
+,Opportunity,Growth,EQ Satellite,ABK,ICICI Pru Nifty IT Index Dir-G,Equity,MF,Large Cap,500000.57,428176.5
+FD0032,Emergency,Core Fixed Income,Liquid,HUF,IDFC FD - HUF,Debt,FD,FD,600000.0,654000.0
+CASH,Liquid,Capital Preservation,Liquid,HUF,CASH,Debt,Cash,Cash,1850000.0,1924000.0
+MF091,Liquid,Conservative Growth,Liquid,HUF,ICICI Pru Ultra Short Term Dir-G-HUF,Debt,MF,Liquid,1000000.04,1042410.12
+,Liquid,Conservative Growth,Liquid,HUF,SBI Short Term Debt Dir-G,Debt,MF,Short Term,1250000.07,1293775.78
+MF081,Opportunity,Core Fixed Income,Debt Core,HUF,ICICI Pru All Seasons Bond Dir-G,Debt,MF,Gilt,989999.84,1048128.6
+MF082,Opportunity,Core Fixed Income,Debt Core,HUF,ICICI Pru Gilt Dir-G,Debt,MF,Gilt,1050000.04,1102311.85
+,Opportunity,Growth,EQ Satellite,HUF,SBI Nifty Index Dir-G,Equity,MF,Large Cap,500000.06,498484.1
+,Opportunity,Aggressive Growth,EQ Satellite,HUF,SBI Nifty Smallcap 250 Index Dir-G-HUF,Equity,MF,Small Cap,500000.14,474546.49
+CASH,Emergency,Capital Preservation,Liquid,NK,CASH,Debt,Cash,Cash,800000.0,832000.0
+MF080,Liquid,Conservative Growth,Liquid,NK,ICICI Pru Ultra Short Term Dir-G,Debt,MF,Liquid,127457.15,132997.19
+EPF02,Retirement,Core Fixed Income,Debt Core,NK,EPF Nikita,Debt,EPF,EPF,1200000.0,1750000.0
+LIC005,Retirement,Core Fixed Income,Debt Core,NK,LIC - Jeevan Akshay - IV,Debt,FD,FD,300000.0,321000.0
+MF039,Retirement,Aggressive Growth,EQ Core,NK,SBI Small Cap Dir-G,Equity,MF,Small Cap,254945.9,296250.13
+NP002,Retirement,Growth,EQ Core,NK,NPS Fund - LIC,Equity,NPS,NPS,341000.0,570000.0
+UL005,Retirement,Conservative Growth,Debt Core,NK,ULIP - Max Bupa,Debt,ULIP,ULIP,824000.0,1300000.0
+G004,Children,Gold,Debt Core,NK,Sovergian Gold Bonds,Gold,Gold,Bonds,33000.0,33000.0
+MF065,Children,Core Fixed Income,Debt Core,NK,ICICI Pru Short Term Dir-G,Debt,MF,Short Term,1000000.3,1101937.31
+MF068,Children,Growth,EQ Core,NK,ICICI Pru Nifty 50 Index Dir-G,Equity,MF,Large Cap,1775000.06,1998408.64
+MF072,Children,Aggressive Growth,EQ Core,NK,SBI Nifty Smallcap 250 Index Dir-G,Equity,MF,Small Cap,549999.68,539816.87
+MF073,Children,Growth,EQ Core,NK,SBI Large & Midcap Dir-G,Equity,MF,MultiCap,330001.0,436852.89
+PPF02,Children,Core Fixed Income,Debt Core,NK,PPF,Debt,PPF,PPF,1579000.0,2745000.0
+SS001,Children,Core Fixed Income,Debt Core,NK,Sukanya Samrudhi Scheme - Anvi,Debt,PPF,PPF,380000.0,430000.0
+UL004,Children,Conservative Growth,Debt Core,NK,UTI ULIP 2,Debt,ULIP,ULIP,75000.0,95000.0
+MF067,Opportunity,Growth,EQ Satellite,NK,,,,,0.0,0.0
+MF084,Opportunity,Growth,EQ Satellite,NK,Axis Greater China Equity FoF Dir-G,Equity,MF,International,299999.2,512675.72
+MF090,Opportunity,Growth,EQ Satellite,NK,ICICI Pru NASDAQ 100 Index Dir-G,Equity,MF,International,300000.02,386755.59
+MF093,Opportunity,Growth,EQ Satellite,NK,SBI Gold Dir-G,Gold,MF,Gold,150000.32,199220.64
+,Opportunity,Growth,EQ Satellite,NK,SBI Nifty India Consumption Index Dir-G,Equity,MF,Large Cap,499998.87,471765.26
+,Opportunity,Growth,EQ Satellite,NK,Navi Nifty 50 Index Dir-G,Equity,MF,Large Cap,725000.05,761296.16
+,Opportunity,Aggressive Growth,EQ Satellite,NK,BTC - Bitcoin,BTC,MF,BTC,50000.0,45000.0
